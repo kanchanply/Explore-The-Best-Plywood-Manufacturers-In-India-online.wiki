@@ -4,5 +4,6 @@ The best thing about the plywood manufacturers in India is that they always use 
 
 **Why should we go for the plywood?**
 
-The basic reason behind this is that [Plywood manufacturers in India ](http://kanchanply.com) guarantee that all such products are superior in quality as well as in durability as compared to the common wood. One amazing thing is that it is also capable of resisting seldom shrinks, warps, cracks and twists like common wood change with the climatic conditions.  
+The basic reason behind this is that [Plywood manufacturers in India ](http://kanchanply.com) guarantee that all such products are superior in quality as well as in durability as compared to the common wood. One amazing thing is that it is also capable of resisting seldom shrinks, warps, cracks and twists like common wood change with the climatic conditions. 
+ 
 What the most interesting thing is that these plywood companies in India are easily accessible, no one has a need to go anywhere. Just try to do some online search and choose a particular site to get plywood product and they will provide you with your required product. 
